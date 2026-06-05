@@ -7,9 +7,9 @@ function App() {
   );
 
   // Step 2: Un-comment the bird2 variable below
-  // const bird2 = new Audio(
-  //   "/bird2.mp3"
-  // );
+  const bird2 = new Audio(
+    "/bird2.mp3"
+  );
 
   function toggle1() {
     if (bird1.paused) {
@@ -20,14 +20,23 @@ function App() {
   };
 
   // Step 3: Define the toggle2 function here
-  // It should work exactly like toggle1 but use bird2 variable
+  // It should work exactly like toggle1 but use 
+  // bird2 variable
+  function toggle2() {
+    if (bird2.paused) {
+      bird2.play();
+    } else {
+        bird2.pause();
+    }
+  }
 
 
   return (
     <div>
       <button onClick={toggle1}>Caspian Tern 1</button>
-      {/* Step 1: Add toggle2 function to the onClick attribute below */}
-      <button onClick={}>Caspian Tern 2</button>
+      {/* Step 1: Add toggle2 function to the 
+      onClick attribute below */}
+      <button onClick={toggle2}>Caspian Tern 2</button>
     </div>
   );
 }
